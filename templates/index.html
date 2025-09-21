@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Python Web Terminal</title>
+    <style>
+      body { font-family: monospace; background:#111; color:#eee; }
+      #terminal { width: 90%; height: 70vh; margin: 20px auto; padding:10px; background:#000; border-radius:8px; overflow:auto; }
+      #cmd { width:90%; padding:8px; margin:10px; }
+      .line { white-space: pre-wrap; }
+    </style>
+  </head>
+  <body>
+    <h2 style="text-align:center;color:#fff">Python Web Terminal (Local Only)</h2>
+    <div id="terminal"></div>
+    <input id="cmd" placeholder="Type a command and press Enter" autocomplete="off" />
+    <script src="/static/terminal.js"></script>
+  </body>
+</html>
